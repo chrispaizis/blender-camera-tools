@@ -51,4 +51,8 @@ file.
 
 ## License
 
-No license has been selected for this project yet.
+Copyright (C) 2026 Chris Paizis.
+
+This project is licensed under the GNU General Public License, version 3 or
+(at your option) any later version. See [LICENSE](LICENSE) for the full license
+text.

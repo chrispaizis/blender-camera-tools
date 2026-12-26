@@ -1,5 +1,8 @@
 """Interactive pan and sensor-size zoom for the active Blender camera."""
 
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 Chris Paizis
+
 bl_info = {
     "name": "Camera Pan and Zoom",
     "author": "Chris Paizis",
