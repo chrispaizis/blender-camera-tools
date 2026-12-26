@@ -35,12 +35,31 @@ The panel also exposes the camera's horizontal and vertical shift and sensor
 width. The sensor height is adjusted along with the width to preserve the
 sensor ratio.
 
+## Keep an Object Centered
+
+1. Choose an object in **Center Object**.
+2. Click **Start Tracking** to add drivers to the active camera's horizontal and
+   vertical shift. The drivers follow the selected object's origin as it or the
+   camera moves.
+3. Click **Stop Tracking** to remove the drivers and helper object and restore
+   the camera shifts saved when tracking started.
+
+Tracking supports perspective and orthographic cameras. While it is active, the
+shift and sensor fields and drag-panning are locked; mouse-wheel zoom remains
+available. The tracking drivers are stored in the `.blend` file. Existing
+drivers on either camera shift must be removed before tracking can be enabled.
+
+The tracking expressions update for mouse-wheel zoom and **Reset to Original**.
+If you change the camera lens, sensor fit, or render aspect elsewhere, stop and
+restart tracking so the expressions use the new camera settings.
+
 ## Reset to Original
 
 Click **Reset to Original** in the panel to restore the camera's shift and
 sensor dimensions to the values saved when the add-on was first activated for
 that camera. These saved values are stored with the camera data in the `.blend`
-file.
+file. If tracking is active, this resets the tracked camera's base framing
+without disabling tracking.
 
 ## Troubleshooting
 
